@@ -1,8 +1,13 @@
-# 北岳恒山与悬空寺 · 中国山岳三维志
+# 北岳恒山与悬空寺 · 中国山岳三维志 ｜ Mount Heng, Shanxi
 
-[在线游览](https://ironadd.github.io/beiyue-hengshan-3d/) · [下载 Blender 和 GLB](https://github.com/ironadd/beiyue-hengshan-3d/releases/latest/download/beiyue-hengshan-3d-models.zip) · [地形数据许可](public/DATA.txt)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/beiyue-hengshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/beiyue-hengshan-3d/releases/latest/download/beiyue-hengshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![翠屏峰岩檐下的悬空寺，场景渲染](docs/preview.jpg)
+从金龙峡仰望悬空寺，沿朱栏木桥穿过绝壁间的南北二楼。<br>
+[Start in Jinlong Gorge](https://ironadd.github.io/beiyue-hengshan-3d/#xuankong/walk/1/0) and look up at the beams supporting the Hanging Temple. Cross the red footbridge between the two towers, then head to the stone steps of Mount Heng.
+
+[![翠屏峰岩檐下的悬空寺，场景渲染](docs/preview.jpg)](https://ironadd.github.io/beiyue-hengshan-3d/)
+
+[地形数据许可](public/DATA.txt)
 
 在金龙峡仰望悬空寺。沿岩壁登上朱栏木桥，从南楼走向北楼。随后转到恒山南坡，在崇灵门内攀登一百零三级石阶，出贞元殿前庭西行，经会仙府、九天宫，抵达天峰岭。
 
@@ -57,3 +62,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/beiyue-h
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 
 The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/nanyue-hengshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/nanyue-hengshan.webp" alt="南岳衡山 · Mount Heng, Hunan"><br><strong>南岳衡山</strong><br><sub>Mount Heng, Hunan</sub></a><br><a href="https://github.com/ironadd/nanyue-hengshan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/wutaishan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/wutaishan.webp" alt="五台山 · Mount Wutai"><br><strong>五台山</strong><br><sub>Mount Wutai</sub></a><br><a href="https://github.com/ironadd/wutaishan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/pingyao-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/pingyao.webp" alt="平遥古城 · Ancient City of Pingyao"><br><strong>平遥古城</strong><br><sub>Ancient City of Pingyao</sub></a><br><a href="https://github.com/ironadd/pingyao-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
